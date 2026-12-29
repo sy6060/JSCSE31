@@ -14,7 +14,7 @@ app.get("/students", (req, res) => {
 });
 
 // POST - Add a new student
-app.post("/students", (req, res) => {~
+app.post("/students", (req, res) => {
   const newStudent = {
     id: students.length + 1,
     name: req.body.name
